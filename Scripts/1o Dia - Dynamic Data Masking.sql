@@ -3,6 +3,8 @@
  Autor: Landry Duailibe
  
  Hands On: Dynamic Data Masking
+ Altera 1
+
 **********************************************************/
 use master
 go
